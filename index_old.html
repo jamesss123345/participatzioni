@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cristian &amp; Sofia, 17 ottobre 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--carta:#fff;--inchiostro:#111;--grigio:#666;--filo:#bbb;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--carta);color:var(--inchiostro);font:1.125rem/1.55 "Libertinus Sans",serif;text-align:center}
+a{color:inherit;text-underline-offset:.2em}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.4rem;padding:1rem;border-block:1px solid var(--filo)}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+section,header,footer{position:relative;max-width:52rem;margin:auto;padding:4.5rem 1.5rem}
+section+section{border-top:1px solid var(--filo)}
+h2{font-size:1.9rem;font-weight:400;margin:0 0 .6rem}
+h3{font-size:1.2rem;margin:0 0 .5rem}
+p{margin:.5rem 0}
+.cornice{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;max-width:58rem;padding-block:3rem}
+.hero{display:grid;place-items:center;margin:0 0 1.2rem}
+.hero-anello{grid-area:1/1;width:min(100%,30rem);overflow:visible;animation:anello-in 1.8s cubic-bezier(.2,.7,.25,1) both}
+.hero-testo{fill:var(--inchiostro);font:11px var(--font-elfico,"Tengwar Annatar","Libertinus Sans",serif);letter-spacing:1.7px}
+.hero-nomi{grid-area:1/1;display:grid;gap:.1rem;max-width:76%;font-family:var(--font-nomi,"Libertinus Sans",serif);font-size:clamp(2rem,8vw,3rem);font-weight:400;line-height:1.1;animation:nomi-in .7s ease-out 1.2s both}
+.hero-congiunzione{font-size:.62em;font-style:italic}
+.sottotitolo{font-size:1.2rem;letter-spacing:.03em}
+.intro{max-width:34rem;margin:1.5rem auto 1.8rem}
+.contatore{display:inline-block;overflow:hidden;vertical-align:bottom;font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.contatore-valore{display:inline-block;min-width:1ch}
+.pulsante{display:inline-block;padding:.65rem 1.4rem;border:1px solid var(--inchiostro);background:var(--inchiostro);color:var(--carta);text-decoration:none}
+.pulsante:hover{background:var(--carta);color:var(--inchiostro)}
+.griglia{display:grid;gap:1rem;text-align:left;margin-top:2rem}
+.tappa,.scheda{padding:1.2rem;border:1px solid var(--filo)}
+.tappa .ora{display:block;margin-bottom:.35rem;font-size:.95rem;font-weight:700}
+.tappa p,.scheda p{margin:.35rem 0}
+.indirizzo{margin:.5rem 0 1rem}
+.dati-regalo{display:grid;gap:.6rem;max-width:28rem;margin:1.5rem auto;text-align:left}
+.dati-regalo p{margin:0}
+#iban{font-size:1.15rem;font-weight:700;overflow-wrap:anywhere}
+form{display:grid;gap:1rem;text-align:left;max-width:32rem;margin:2rem auto 0}
+label{display:grid;gap:.3rem}
+fieldset{display:grid;gap:.6rem;border:0;padding:0;margin:0}
+legend{margin-bottom:.4rem;font-weight:700}
+fieldset label{display:flex;gap:.6rem;align-items:center}
+input,textarea{font:inherit;padding:.6rem;border:1px solid var(--filo);border-radius:2px;width:100%}
+input[type=radio]{width:auto}
+button{font:inherit;padding:.7rem 1.6rem;background:var(--inchiostro);color:var(--carta);border:1px solid var(--inchiostro);border-radius:2px;cursor:pointer}
+:focus-visible{outline:2px solid var(--inchiostro);outline-offset:3px}
+.nota{font-size:.95rem;color:var(--grigio)}
+.contatti{display:grid;gap:.5rem}
+.chiusura{padding-top:2rem}
+.chiusura img{display:block;margin:1.5rem auto 0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes anello-in{from{opacity:0;transform:scale(.3) rotate(-100deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes nomi-in{from{opacity:0;transform:translateY(.5rem)}to{opacity:1;transform:translateY(0)}}
+@media (min-width:42rem){.griglia-strutture{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:56rem){.griglia-strutture{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.hero-anello,.hero-nomi{animation:none}}
+</style>
+</head>
+<body>
+
+<header class="cornice" id="home">
+  <h1 class="hero" aria-label="Cristian e Sofia">
+    <svg class="hero-anello" viewBox="0 0 360 360" role="img" aria-label="Iscrizione circolare: Cristian e Sofia">
+      <defs><path id="percorso-anello" d="M 180,54 a126,126 0 1,1 0,252 a126,126 0 1,1 0,-252"></path></defs>
+      <text class="hero-testo"><textPath href="#percorso-anello" textLength="791" lengthAdjust="spacing">Due anelli per unirli, due anelli per accompagnarli e due anelli per custodirli, e nell'eternità legarli.</textPath></text>
+    </svg>
+    <span class="hero-nomi"><span>Cristian</span><span class="hero-congiunzione">&amp;</span><span>Sofia</span></span>
+  </h1>
+  <p class="sottotitolo"><time datetime="2027-10-17">17 ottobre 2027</time></p>
+  <p class="intro">Dopo <span class="contatore" aria-hidden="true"><span class="contatore-valore" id="contatore">1</span></span><span class="sr-only">tanti</span> anni insieme abbiamo deciso di fare il passo più bello. Vorremmo che foste con noi in questo giorno speciale.</p>
+  <a class="pulsante" href="#rsvp">Conferma la tua presenza</a>
+</header>
+
+<nav aria-label="Sezioni">
+  <a href="#programma">Il programma</a><a href="#dormire">Dove dormire</a>
+  <a href="#regalo">I nostri sogni</a><a href="#rsvp">Conferma</a><a href="#contatti">Contatti</a>
+</nav>
+
+<main>
+<section id="programma">
+  <h2>Il programma</h2>
+  <div class="griglia griglia-programma">
+    <article class="tappa">
+      <time class="ora" datetime="2027-10-17T12:00">Ore 12:00 · Cerimonia</time>
+      <p>Il momento in cui tutto comincia. Prendete posto con calma e tenete a portata di mano un fazzoletto.</p>
+      <p><strong>Parrocchia San Nicola di Bari</strong><br>Via Chiesa 4, Muravera</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Chiesa+di+San+Nicola+di+Bari+Muravera" target="_blank" rel="noreferrer">Apri la mappa della cerimonia</a>
+    </article>
+    <article class="tappa">
+      <h3>Aperitivo</h3>
+      <p>Un brindisi per ritrovarci, abbracciarci e iniziare a festeggiare.</p>
+      <p><strong>Ricevimento: Ai 4 Mori</strong><br>S.S. 125 km 58, Muravera</p>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Camping+Village+4+Mori+Muravera" target="_blank" rel="noreferrer">Apri la mappa del ricevimento</a>
+    </article>
+    <article class="tappa">
+      <h3>Pranzo</h3>
+      <p>Si mangia, si ride, si chiacchiera.</p>
+    </article>
+    <article class="tappa">
+      <h3>Taglio della torta</h3>
+      <p>Un momento dolce. In tutti i sensi.</p>
+    </article>
+    <article class="tappa">
+      <h3>Festa</h3>
+      <p>Qui si balla. Le scarpe comode non sono un’opzione, sono un consiglio d’amico.</p>
+    </article>
+  </div>
+</section>
+
+<section id="dormire">
+  <h2>Dove dormire</h2>
+  <p>Per chi viene da fuori abbiamo selezionato alcune strutture vicine:</p>
+  <div class="griglia griglia-strutture">
+    <article class="scheda">
+      <h3>[Struttura 1]</h3>
+      <p>[Breve descrizione]</p><p>[Distanza]</p><p>[Link]</p>
+    </article>
+    <article class="scheda">
+      <h3>[Struttura 2]</h3>
+      <p>[Breve descrizione]</p><p>[Distanza]</p><p>[Link]</p>
+    </article>
+    <article class="scheda">
+      <h3>[Struttura 3]</h3>
+      <p>[Breve descrizione]</p><p>[Distanza]</p><p>[Link]</p>
+    </article>
+  </div>
+</section>
+
+<section id="regalo">
+  <h2>Per realizzare i nostri sogni</h2>
+  <p>Se vorrete accompagnarci anche nei sogni che verranno:</p>
+  <div class="dati-regalo">
+    <p><strong>Intestatario:</strong> Sofia Cincotti</p>
+    <p><strong>IBAN:</strong> <span id="iban">IT60 X054 2811 1010 0000 0123</span></p>
+    <p><strong>Causale:</strong> Cristian e Sofia</p>
+  </div>
+  <button type="button" id="copia">Copia IBAN</button>
+</section>
+
+<section id="rsvp">
+  <h2>Conferma la tua presenza</h2>
+  <p>Ci farebbe tanto piacere condividere questo giorno con voi. Vi chiediamo di confermare entro il <strong>[data scadenza]</strong>.</p>
+  <p class="nota">Compila il modulo oppure scriveteci su WhatsApp: <a href="https://wa.me/[numero]">[numero]</a>.</p>
+  <!-- Creare il form su formspree.io e inserire il proprio ID -->
+  <form action="https://formspree.io/f/IL_TUO_ID" method="POST">
+    <label>Nome e cognome
+      <input name="nome" required autocomplete="name">
+    </label>
+    <fieldset>
+      <legend>Parteciperai?</legend>
+      <label><input type="radio" name="presenza" value="si" required> Sì, ci sarò</label>
+      <label><input type="radio" name="presenza" value="no"> No, non potrò esserci</label>
+    </fieldset>
+    <label>Numero di adulti
+      <input type="number" name="adulti" min="1" value="1" required>
+    </label>
+    <label>Numero di bambini
+      <input type="number" name="bambini" min="0" value="0" required>
+    </label>
+    <label>Allergie o intolleranze alimentari (indicare chi e cosa)
+      <textarea name="alimentazione" rows="3"></textarea>
+    </label>
+    <button type="submit">Compila il modulo</button>
+  </form>
+</section>
+
+<section id="contatti">
+  <h2>Contatti</h2>
+  <div class="contatti">
+    <p>Cristian: <a href="tel:[numero-cristian]">[numero]</a> · Sofia: <a href="tel:[numero-sofia]">[numero]</a></p>
+    <p>Email: <a href="mailto:[indirizzo]">[indirizzo]</a></p>
+  </div>
+</section>
+</main>
+
+<footer class="chiusura">
+  <p>Non vediamo l’ora di abbracciarvi!</p>
+  <p><strong>Cristian &amp; Sofia</strong></p>
+  <img src="img/gatti.png" alt="" width="90">
+</footer>
+
+<script>
+const contatore = document.getElementById('contatore');
+let anniDecorativi = 1n;
+const formatoContatore = new Intl.NumberFormat('it-IT');
+window.setInterval(() => {
+  anniDecorativi += 1n;
+  contatore.textContent = formatoContatore.format(anniDecorativi);
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    contatore.animate(
+      [{ transform: 'translateY(100%)', opacity: .2 }, { transform: 'translateY(0)', opacity: 1 }],
+      { duration: 300, easing: 'ease-out' }
+    );
+  }
+}, 1000);
+
+document.getElementById('copia').addEventListener('click', async e => {
+  const iban = document.getElementById('iban').textContent.replace(/\s/g,'');
+  try { await navigator.clipboard.writeText(iban); e.target.textContent = 'IBAN copiato'; }
+  catch { e.target.textContent = 'Seleziona e copia a mano'; }
+});
+</script>
+</body>
+</html>
